@@ -1,0 +1,17 @@
+Card Serial : C-01
+User Story  : US-11
+Title       : Customer Registration
+Role        : Customer
+
+User Story
+----------
+As a customer,
+I want to create an account,
+so that I can book and manage car services.
+
+Acceptance Criteria
+-------------------
+1. Customer can enter name, email, phone number and password in the registration form.
+2. All fields are required. If any field is empty, an error message is shown.
+3. The same email cannot be used to register more than one account.
+4. After a successful registration the customer gets a confirmation message and can log in.
